@@ -3,19 +3,18 @@ Welcome to the FaMe wiki. This documentation covers various topics.
 # Table of Contents
 
 ## 📚 Getting Started
-- [Introduction](./Introduction.md)
-- [Installation](./Installation.md)
-- [Quick Start](./QuickStart.md)
+- [Introduction](./Introduction)
+- [Installation](./Installation)
+- [Quick Start](./QuickStart)
 
 ## 🛠️ Implementation
-- [FaMe-modeler](./Settings.md)
-- [FaMe-ros](./Customization.md)
+- [FaMe-modeler](./FaMe-modeler)
+- [FaMe-ros](./FaMe-ROS)
 
 ## 🤖 Experiments
+- [Examples](./Examples.md)
 - [API Reference](./APIReference.md)
 - [Endpoints](./Endpoints.md)
-- [Examples](./Examples.md)
-
 
 ## 🌐 External Resources
 - [bpmn.io](https://bpmn.io/)
