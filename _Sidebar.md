@@ -1,12 +1,25 @@
 # FaMe
-* [Home][home]
-* [Introduction][introduction]
-* [FaMe-Modeler][modeler]
-* [FaMe-ROS][ros]
-* [Experiments][implementation]
 
-[home]: Home
-[introduction]: Introduction
-[implementation]: Implementation
-[modeler]: Modeler
-[ros]: ROS
+## 📚 Getting Started
+- [Introduction](./Introduction)
+- [Installation](./Installation)
+- [Quick Start](./QuickStart)
+
+## 🛠️ Implementation
+- [FaMe-modeler](./FaMe-modeler)
+- [FaMe-ros](./FaMe-ROS)
+
+## 🤖 Experiments
+- [Examples](./Examples.md)
+- [API Reference](./APIReference.md)
+- [Endpoints](./Endpoints.md)
+
+## 🌐 External Resources
+- [bpmn.io](https://bpmn.io/)
+- [ROS2](https://docs.ros.org/en/foxy/index.html)
+- [Gazebo](https://gazebosim.org/home)
+
+## 📝 License
+- [License Information](./LICENSE.md)
+
+
