@@ -8,5 +8,5 @@
 [home]: Home
 [introduction]: Introduction
 [implementation]: Implementation
-[modeler]: FaMe-Modeler
-[ros]: FaMe-ROS
+[modeler]: modeler
+[ros]: ros
