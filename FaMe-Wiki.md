@@ -1,5 +1,3 @@
-# FaMe Wiki
-
 Welcome to the FaMe wiki. This documentation covers various topics.
 
 
