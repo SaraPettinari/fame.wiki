@@ -8,5 +8,5 @@
 [home]: Home
 [introduction]: Introduction
 [implementation]: Implementation
-[modeler]: modeler
-[ros]: ros
+[modeler]: Modeler
+[ros]: ROS
