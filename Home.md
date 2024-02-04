@@ -22,6 +22,6 @@ Welcome to the FaMe wiki. This documentation covers various topics.
 - [Gazebo](https://gazebosim.org/home)
 
 ## 📝 License
-- [License Information](../../fame/LICENSE.md)
+- [License Information](fame/LICENSE.md)
 
 
