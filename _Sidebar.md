@@ -10,7 +10,8 @@
 - [FaMe-ros](./FaMe-ROS)
 
 ## Experiments
-- [Examples](./Examples.md)
+- [SimulationEnvironment](./SimulationEnvironment)
+- [PhysicalEnvironment](./PhysicalEnvironment)
 - [API Reference](./APIReference.md)
 - [Endpoints](./Endpoints.md)
 
