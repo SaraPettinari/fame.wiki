@@ -13,7 +13,7 @@ Reference papers:
 * F. Corradini, S. Pettinari, B. Re, L. Ruschioni, F. Tiezzi. Enhancing Compatibility in QoS Communication for the Internet of Robotic Things. ER Forum/Posters/Demos, inpress, CEUR-WS.org, 2023.
 * Khalid Bourr, Flavio Corradini, Sara Pettinari, Barbara Re, Lorenzo Rossi, Francesco Tiezzi. Disciplined use of BPMN for mission modeling of Multi-Robot Systems. In: Proceedings of the Forum at Practice of Enterprise Modeling (PoEM 2021), pp. 1–10, CEUR-WS.org, 2021.
 
-Find the bibtex [here](https://github.com/SaraPettinari/fame/wiki/References).
+Find the BibTeX [here](https://github.com/SaraPettinari/fame/wiki/References).
 
 ![image](https://github.com/SaraPettinari/fame/assets/26749593/00d581aa-65cc-4415-b254-d8d94f88475e)
 
