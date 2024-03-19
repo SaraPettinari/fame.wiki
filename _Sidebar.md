@@ -12,8 +12,6 @@
 ## Experiments
 - [SimulationEnvironment](./SimulationEnvironment)
 - [PhysicalEnvironment](./PhysicalEnvironment)
-- [API Reference](./APIReference.md)
-- [Endpoints](./Endpoints.md)
 
 ## External Resources
 - [bpmn.io](https://bpmn.io/)
